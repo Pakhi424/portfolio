@@ -1,0 +1,98 @@
+{
+  "basics": {
+    "name": "Pakhi Mishra",
+    "label": "Backend Engineer",
+    "title": "Backend Engineer | Node.js & Express | REST APIs | SQL (PostgreSQL) | 70+ DSA @LeetCode (1670 Rating | Top 15%) | Building Scalable Backend Systems",
+    "email": "mishrapakhi173@gmail.com",
+    "location": "Raipur, Chhattisgarh, India",
+    "summary": "Backend-focused developer building production-ready REST APIs using Node.js, Express, MongoDB, and Redis. I design modular and scalable backend systems with JWT-based authentication, role-based access control (RBAC), structured error handling, and clean MVC architecture. I focus on performance optimization using server-side caching and rate limiting to improve reliability under burst traffic.",
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "url": "https://www.linkedin.com/in/pakhi-mishra-542668244"
+      },
+      {
+        "network": "Personal",
+        "url": "https://ai.studio/apps/8056a536-9f25-49a0-af0d-f95987066121"
+      }
+    ]
+  },
+  "experience": [
+    {
+      "company": "D.O.M Family",
+      "position": "Technical Support Engineer",
+      "location": "United States",
+      "startDate": "2023-11",
+      "endDate": "Present",
+      "highlights": [
+        "Investigated REST API failures by analyzing backend logs and request payloads to enhance system reliability.",
+        "Diagnosed database inconsistencies that impacted application workflows, ensuring smooth operations.",
+        "Collaborated with engineering teams to reproduce production bugs, fostering a culture of teamwork and problem-solving.",
+        "Developed structured debugging documentation, significantly improving the issue resolution cycle."
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "title": "70+ DSA @LeetCode",
+      "context": "1670 Rating | Top 15%",
+      "type": "metric"
+    },
+    {
+      "title": "Virtual Event Management API",
+      "context": "Built and deployed a production-ready API with JWT, Redis, Rate limiting, and MongoDB optimization.",
+      "type": "project"
+    },
+    {
+      "title": "System Troubleshooting",
+      "context": "Independently debugged TLS mismatches, authentication errors, and cloud configuration issues.",
+      "type": "leadership"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Virtual Event Management API",
+      "stack": ["Node.js", "Express", "MongoDB", "Redis", "JWT", "Upstash", "Render"],
+      "highlights": [
+        "Secure JWT authentication",
+        "Redis-based caching (Upstash) reducing repeated DB queries",
+        "Rate limiting to prevent API abuse",
+        "MongoDB schema optimization and indexing",
+        "Cloud deployment on Render with environment-based configuration"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Backend",
+      "keywords": ["Node.js", "Express", "REST APIs", "MVC Architecture", "JWT", "RBAC"]
+    },
+    {
+      "name": "Databases",
+      "keywords": ["SQL (PostgreSQL)", "MongoDB", "Redis", "Upstash"]
+    },
+    {
+      "name": "Tools & Concepts",
+      "keywords": ["Rate Limiting", "Caching", "System Design", "Troubleshooting", "Cloud Deployment (Render)"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Manipal Institute of Technology",
+      "area": "Artificial Intelligence",
+      "studyType": "Master of Computer Applications - MCA",
+      "startDate": "2025-01",
+      "endDate": "2027-01"
+    },
+    {
+      "institution": "Airtribe",
+      "area": "Backend Engineering Launchpad",
+      "startDate": "2025-11",
+      "endDate": "2026-10"
+    }
+  ],
+  "extra": [
+    "Interested in backend roles where clean architecture, performance, and system design matter.",
+    "Top Skills: Redis, upstash, Role-Based Access Control (RBAC)"
+  ]
+}
